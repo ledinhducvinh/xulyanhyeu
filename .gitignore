@@ -1,0 +1,12 @@
+face_env/
+__pycache__/
+*.pyc
+
+unknown_faces/
+customer_database/
+
+*.exe
+*.bin
+
+.DS_Store
+Thumbs.db
